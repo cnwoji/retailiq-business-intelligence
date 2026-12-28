@@ -1,0 +1,7 @@
+{
+  "name": "Blush and Berry",
+  "dataColors": ["#792D46", "#B68B65", "#30232B", "#D99AAE", "#F3DCE3"],
+  "background": "#FFF5E9",
+  "foreground": "#30232B",
+  "tableAccent": "#792D46"
+}

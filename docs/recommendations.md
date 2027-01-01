@@ -20,6 +20,8 @@ Maison Belle is growing. Sales rose about 51% from 2023 to 2026, and profit rose
 
 **Timing.** Sales are usually lowest early in the year and stronger towards the end.
 
+**Big sellers aren't always profitable.** The Canon imageCLASS 2200 Copier brings in the most sales ($61.6K) and makes $25.2K in profit. But four of the ten best sellers made no money: three lost some, and the HON 5400 chairs only broke even.
+
 ## What I'd do
 
 1. **Limit discounts to 20%** unless there is a clear reason, such as clearing old stock.

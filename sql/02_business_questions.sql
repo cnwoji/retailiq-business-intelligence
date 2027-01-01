@@ -64,3 +64,12 @@ SELECT EXTRACT(YEAR FROM order_date) AS order_year,
 FROM orders
 GROUP BY order_year
 ORDER BY order_year;
+
+-- Which products bring in the most sales?
+SELECT product_name,
+       ROUND(SUM(sales), 2)  AS total_sales,
+       ROUND(SUM(profit), 2) AS total_profit
+FROM orders
+GROUP BY product_name
+ORDER BY total_sales DESC
+LIMIT 10;
